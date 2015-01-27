@@ -9,7 +9,7 @@
   - Hiểu được ưu điểm và nhược điểm của sidekiq so với các gem xử lý ngầm khác
 
 ### Nội dung báo cáo:
-  - Giới thiệu chung
+  - [Giới thiệu chung](https://github.com/letrungkien/sidekiq_experiment/wiki/Gi%E1%BB%9Bi-thi%E1%BB%87u-chung)
   - Xây dựng ứng dụng
   - Best practices
   - Ưu điểm và nhược điểm
