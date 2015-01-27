@@ -124,5 +124,14 @@ class MessageWorker
   end
 end
 ```
+  Bật sidekiq và redis-server lên bằng cách mở 2 tab của terminal
+```
+terminal 1:
+panda~/Documents/Framgia/monthly_report/sidekiq_experiment (master)$ sidekiq
+
+terminal 2:
+panda~/Documents/Framgia/monthly_report/sidekiq_experiment (master)$ redis-server
+```
+
   Giao diện trang show của user. User có thể gửi tin nhắn đến các user còn lại và hẹn giờ gửi. Có thể chọn `0` phút để gửi ngay lập tức.
 ![User show](https://github.com/letrungkien/sidekiq_experiment/blob/master/app/assets/images/user_show.png "User show page")
