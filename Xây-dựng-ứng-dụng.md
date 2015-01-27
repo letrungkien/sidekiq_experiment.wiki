@@ -146,4 +146,6 @@ tail -f path/to/sidekiq.log
 MyWorker.perform_in(10.minutes, some_arguments)
 ```
   Vào đúng một thời điểm
+```ruby
 MyWorker.perform_at(timestamp, some_arguments)
+```
