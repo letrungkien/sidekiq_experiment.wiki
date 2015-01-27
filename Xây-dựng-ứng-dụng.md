@@ -40,7 +40,7 @@ staging:
 production:
   :concurrency: 25
 ```
-  Gìơ ta sẽ tạo một ứng dụng cho phép người dùng gửi tin nhắn đến cho người dùng khác.
+  Giờ ta sẽ tạo một ứng dụng cho phép người dùng gửi tin nhắn đến cho người dùng khác.
   Chúng ta cần có 2 model là User và Message. User có method là `send_message`
 ```ruby
 #config/routes.rb
