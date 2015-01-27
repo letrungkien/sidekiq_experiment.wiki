@@ -12,7 +12,7 @@ cd redis-stable
 make
 ```
   Thêm sidekiq vào Gemfile của ứng dụng:
-```
+```ruby
 gem "sidekiq"
 ```
   Sau đó chạy `bundle install` để lấy gem về.
