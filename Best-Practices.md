@@ -12,7 +12,7 @@ user = User.first
 AWorker.perform_async(user.id)
 ```
 
-  *Job nên trả và giá trị không đổi và chạy trong transaction
+  * Job nên trả và giá trị không đổi và chạy trong transaction
   Không đổi là khi job được xử lý nhiều lần mà không làm thay đổi giá trị. Ví dụ như khi chạy lại vì lỗi, một job có thể chưa được xử lý hoàn toàn, trả về lỗi và được xử lý lại cho đến khi nó thành công. Minh họa đơn giản như bạn chuyển khoản: tiền tài khoản của bạn về tài khoản của người nhận
 
 ```ruby
