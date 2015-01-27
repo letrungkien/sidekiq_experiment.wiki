@@ -140,3 +140,10 @@ panda~/Documents/Framgia/monthly_report/sidekiq_experiment (master)$ redis-serve
 ```
 tail -f path/to/sidekiq.log
 ```
+  Có thể hẹn giờ cho job được chạy
+  Trong 10 phút tới:
+```ruby
+MyWorker.perform_in(10.minutes, some_arguments)
+```
+  Vào đúng một thời điểm
+MyWorker.perform_at(timestamp, some_arguments)
